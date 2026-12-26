@@ -14,7 +14,6 @@ tags:
 series: ""
 date: 2026-11-20T09:00:10.094Z
 cover: "/images/tech-cover.svg"
-image: "/images/tech-cover.svg"
 lastmod: 2026-11-20T09:11:41.576Z
 ---
 
