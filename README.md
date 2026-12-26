@@ -52,4 +52,15 @@ cover: "/uploads/example.webp"
 author: "站点作者"
 ```
 
-第一阶段不接入后台管理，但该结构可被后续自建后台、Headless CMS 或 Git-based CMS 直接复用。
+这些字段由新增的本地 Ivan Blog CMS 直接读取和编辑，详见下方 Docker 启动说明。
+
+## 本地内容后台（Docker）
+
+新增独立的 Ivan Blog CMS；首次通过浏览器配置 GitHub，在 Docker 卷内管理克隆仓库，宿主机不需要安装 Node 或 Hugo。
+
+```bash
+docker build -f admin/Dockerfile -t ivan-blog-cms:local .
+docker run -d --name ivan-blog-cms --restart unless-stopped -p 3000:3000 -v ivan-blog-cms-data:/data ivan-blog-cms:local
+```
+
+在 Windows 浏览器访问 `http://Linux主机IP:3000`。操作说明、凭据配置、数据卷备份和升级步骤见 [后台使用文档](admin/README.md)。

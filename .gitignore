@@ -8,3 +8,11 @@ node_modules/
 .cache/
 .DS_Store
 Thumbs.db
+
+# Local CMS data and credentials (never publish)
+admin/dist/
+admin/.cms-data/
+admin/.env
+admin/.env.*
+!admin/.env.example
+admin/test-results/

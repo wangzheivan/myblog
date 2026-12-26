@@ -7,7 +7,11 @@
     "dev": "git submodule update --init --recursive && hugo server --bind 0.0.0.0 --baseURL http://localhost:1313 --disableFastRender",
     "build": "git submodule update --init --recursive && hugo --gc --minify",
     "build:hugo": "hugo --gc --minify",
-    "serve": "git submodule update --init --recursive && hugo server --bind 0.0.0.0 --baseURL http://localhost:1313 --disableFastRender"
+    "serve": "git submodule update --init --recursive && hugo server --bind 0.0.0.0 --baseURL http://localhost:1313 --disableFastRender",
+    "admin": "npm --prefix admin start",
+    "admin:dev": "npm --prefix admin run dev",
+    "admin:build": "npm --prefix admin run build",
+    "admin:test": "npm --prefix admin test"
   },
   "engines": {
     "node": ">=20"

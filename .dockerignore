@@ -1,0 +1,10 @@
+**
+!admin/
+!admin/**
+admin/node_modules
+admin/dist
+admin/.cms-data
+admin/.env
+admin/.env.*
+!admin/.env.example
+admin/test-results
